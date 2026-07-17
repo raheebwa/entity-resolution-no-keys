@@ -1,0 +1,3 @@
+# The resolver (resolver.py + demo.py) is pure standard library — no install needed.
+# DuckDB is required ONLY for the optional persistence step (to_parquet.py).
+duckdb>=1.0
